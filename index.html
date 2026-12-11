@@ -563,8 +563,8 @@ footer .social a{text-decoration:none}
       <div>
         <ol>
           <li><strong>Arma tu pedido</strong> en el carrito y llena tus datos de entrega.</li>
-          <li><strong>Confirmamos tu pedido</strong> por WhatsApp y te damos los datos de Zelle.</li>
-          <li><strong>Envía el pago</strong> y mándanos la captura por WhatsApp.</li>
+          <li><strong>Confirmamos tu pedido</strong> por WhatsApp.</li>
+          <li><strong>Envía el pago por Zelle</strong> al número que ves abajo y mándanos la captura por WhatsApp.</li>
         </ol>
         <div class="zelle-data" id="zelleData"></div>
       </div>
@@ -610,7 +610,7 @@ footer .social a{text-decoration:none}
       <label>Especificación adicional
         <textarea name="notas" placeholder="Sabores, agregados de la pizza, mensaje del cake, hora de entrega..."></textarea>
       </label>
-      <p class="cart-note">El pago es por Zelle. Te enviamos los datos por WhatsApp al confirmar tu pedido.</p>
+      <p class="cart-note">El pago es por Zelle al 813 461 9200. Te confirmamos tu pedido por WhatsApp.</p>
       <button type="submit" class="btn btn-primary">Finalizar compra por WhatsApp</button>
       <p class="msg" id="checkoutMsg" role="status" aria-live="polite"></p>
     </form>
@@ -645,7 +645,7 @@ footer .social a{text-decoration:none}
 <footer>
   <div class="container">
     <div class="logo">LoreNas Cakes</div>
-    <p>Holguín, Cuba<br>Pedidos por WhatsApp: <a class="phone" href="https://wa.me/5355558974" target="_blank" rel="noopener">+53&nbsp;5555&nbsp;8974</a></p>
+    <p>Holguín, Cuba<br>WhatsApp: <a class="phone" href="https://wa.me/5355558974" target="_blank" rel="noopener">+53&nbsp;5555&nbsp;8974</a><br>WhatsApp: <a class="phone" href="https://wa.me/18134619200" target="_blank" rel="noopener">+1&nbsp;813&nbsp;461&nbsp;9200</a></p>
     <p class="mail">Correo: <a href="mailto:delicias.lorenas@gmail.com">delicias.lorenas@gmail.com</a></p>
     <ul class="social">
       <li><a href="https://www.facebook.com/kakes.lorenas" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a></li>
@@ -664,7 +664,7 @@ const WHATSAPP_NUMBER = "5355558974"; // 53 (Cuba) + 55558974
 
 /* Datos de Zelle: escribe aquí el correo o teléfono para mostrarlo en la página.
    Si lo dejas vacío, los datos se envían por WhatsApp al confirmar el pedido. */
-const ZELLE_CONTACT = "";
+const ZELLE_CONTACT = "813 461 9200";
 if (ZELLE_CONTACT) {
   const z = document.getElementById("zelleData");
   z.textContent = "Zelle: " + ZELLE_CONTACT;
